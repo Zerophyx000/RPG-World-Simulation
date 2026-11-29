@@ -39,7 +39,8 @@ export function appearance(world, c) {
   const body = world.body;
   const garments = wornGarments(world, c.id).map((g) => {
     const t = world.objects.type(g);
-    return { type: g.typeId, state: g.state, bloodied: Boolean(g.data?.bloodied), color: garmentColor(g, c), pattern: g.data?.pattern ?? null, covers: t?.covers ?? [] };
+    // accent / species: a second colour and a shape for garments that have them (a hoodie's paw print, a fursuit)
+    return { type: g.typeId, state: g.state, bloodied: Boolean(g.data?.bloodied), color: garmentColor(g, c), pattern: g.data?.pattern ?? null, accent: g.data?.accent ?? null, species: g.data?.species ?? null, covers: t?.covers ?? [] };
   });
   const wounds = [];
   const missing = [];

@@ -1,0 +1,10 @@
+[
+  { "id": "stutz_family", "name": "the Stutz family", "kind": "family", "public": true,
+    "description": "Werner and Ruth Stutz and their three grown children, all under one roof on the Lindenweg.",
+    "norms": ["Sunday lunch together, no excuses", "what happens in this house stays in this house"],
+    "members": [{ "id": "werner", "role": "father" }, { "id": "ruth", "role": "mother" }, { "id": "marco", "role": "eldest son" },
+                { "id": "jasmin", "role": "daughter" }, { "id": "lia", "role": "youngest daughter" }] },
+  { "id": "buenzach", "name": "the people of Bünzach", "kind": "village", "public": true,
+    "description": "Everyone who lives in the village of Bünzach.",
+    "members": ["werner", "ruth", "marco", "jasmin", "lia"] }
+]

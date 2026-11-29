@@ -1,0 +1,115 @@
+[
+  { "id": "garage_bench", "type": "table", "room": "garage", "state": "standing", "short": "workbench", "surfaceText": "a heavy workbench with a vice, everything on it in its place" },
+  { "id": "gun_cabinet", "type": "chest", "room": "garage", "state": "locked", "owner": "werner", "short": "gun cabinet", "surfaceText": "a grey steel gun cabinet bolted to the wall, locked", "data": { "keyId": "werner_keys" }, "trueText": "Werner's gun cabinet. Only the small key on his key ring opens it." },
+  { "id": "garage_rack", "type": "rack", "room": "garage", "state": "empty", "short": "pegboard", "surfaceText": "a pegboard of tools, each hanging inside its own painted outline" },
+  { "id": "garage_inner_door", "type": "door", "room": "garage", "state": "closed", "owner": "werner", "short": "door into the house" },
+  { "id": "garage_side_door", "type": "door", "room": "garage", "state": "closed", "owner": "werner", "short": "side door to the garden" },
+  { "id": "garage_window", "type": "shutters", "room": "garage", "state": "closed", "short": "garage window", "surfaceText": "a small dusty garage window" },
+
+  { "id": "hall_shoe_bench", "type": "bench", "room": "hallway", "state": "standing", "short": "shoe bench", "surfaceText": "a shoe bench with five pairs of felt slippers" },
+  { "id": "front_door", "type": "door", "room": "hallway", "state": "closed", "owner": "werner", "short": "front door", "surfaceText": "the front door with its frosted glass and an Advent wreath" },
+
+  { "id": "stube_ofen", "type": "hearth", "room": "stube", "state": "lit", "short": "tiled stove", "surfaceText": "a big green tiled stove with a warm bench along it" },
+  { "id": "stube_sofa", "type": "bench", "room": "stube", "state": "standing", "short": "corner sofa", "surfaceText": "a brown corner sofa with crocheted cushions" },
+  { "id": "stube_table", "type": "table", "room": "stube", "state": "standing", "short": "coffee table", "surfaceText": "a low table with the Advent wreath, one candle burning" },
+  { "id": "stube_armchair", "type": "bench", "room": "stube", "state": "standing", "owner": "werner", "short": "Werner's armchair", "surfaceText": "a worn leather armchair facing the television. Nobody else sits in it" },
+  { "id": "stube_window", "type": "shutters", "room": "stube", "state": "open", "short": "window", "surfaceText": "a window with lace curtains onto the garden" },
+  { "id": "stube_basket", "type": "basket", "room": "stube", "state": "whole", "owner": "ruth", "placement": { "relation": "beside", "of": "stube_ofen" }, "short": "sewing basket", "surfaceText": "Ruth's sewing basket, full of knitting" },
+
+  { "id": "kitchen_stove", "type": "oven", "room": "kitchen", "state": "hot", "owner": "ruth", "short": "stove", "surfaceText": "an electric stove and oven, the roast already in" },
+  { "id": "kitchen_counter", "type": "counter", "room": "kitchen", "state": "clean", "short": "counter", "surfaceText": "a long kitchen counter with a knife block and a rising Zopf under a cloth" },
+  { "id": "kitchen_table", "type": "table", "room": "kitchen", "state": "standing", "short": "dining table", "surfaceText": "the family dining table, laid with the Sunday cloth" },
+  { "id": "kitchen_bench", "type": "bench", "room": "kitchen", "state": "standing", "short": "corner bench", "surfaceText": "a wooden corner bench around the table" },
+  { "id": "kitchen_window", "type": "shutters", "room": "kitchen", "state": "open", "short": "kitchen window", "surfaceText": "a steamed-up kitchen window" },
+
+  { "id": "cellar_racks", "type": "rack", "room": "cellar", "state": "full", "short": "apple shelves", "surfaceText": "wooden shelves of apples and jars of preserved plums" },
+  { "id": "cellar_freezer", "type": "chest", "room": "cellar", "state": "closed", "owner": "ruth", "short": "chest freezer", "surfaceText": "a humming white chest freezer" },
+  { "id": "marco_cot", "type": "bed", "room": "cellar", "state": "unmade", "owner": "marco", "short": "camp bed", "surfaceText": "an army camp bed in the shelter, the sleeping bag kicked off" },
+  { "id": "werner_crate", "type": "chest", "room": "cellar", "state": "locked", "owner": "werner", "short": "army crate", "surfaceText": "a green army supply crate with a new padlock", "data": { "keyId": "werner_keys" }, "trueText": "Werner's crate in the shelter. The padlock is new; the key is on his key ring." },
+  { "id": "cellar_door", "type": "door", "room": "cellar", "state": "open", "owner": "werner", "short": "steel shelter door", "surfaceText": "a heavy steel shelter door at the bottom of the stairs" },
+
+  { "id": "parents_bed", "type": "bed", "room": "parents_room", "state": "made", "owner": "werner", "short": "double bed", "surfaceText": "an oak double bed with a carved headboard, made tight" },
+  { "id": "parents_wardrobe", "type": "chest", "room": "parents_room", "state": "closed", "owner": "werner", "short": "wardrobe", "surfaceText": "a big dark oak wardrobe" },
+  { "id": "parents_door", "type": "door", "room": "parents_room", "state": "open", "owner": "werner", "short": "bedroom door" },
+  { "id": "parents_window", "type": "shutters", "room": "parents_room", "state": "closed", "short": "bedroom window" },
+
+  { "id": "lia_bed", "type": "bed", "room": "lia_room", "state": "unmade", "owner": "lia", "short": "bed", "surfaceText": "a bed buried in plush foxes and dragons" },
+  { "id": "lia_wardrobe", "type": "chest", "room": "lia_room", "state": "closed", "owner": "lia", "short": "wardrobe", "surfaceText": "a tall wardrobe with stickers on the doors" },
+  { "id": "lia_stand", "type": "rack", "room": "lia_room", "state": "empty", "owner": "lia", "short": "fursuit stand", "surfaceText": "a padded stand for a fursuit" },
+  { "id": "lia_desk", "type": "table", "room": "lia_room", "state": "standing", "owner": "lia", "short": "desk", "surfaceText": "a desk covered in machined metal parts, calipers and a sewing machine" },
+  { "id": "lia_door", "type": "door", "room": "lia_room", "state": "locked", "owner": "lia", "short": "Lia's door", "surfaceText": "a door with stickers and a cheap lock, its plate freshly scratched", "data": { "keyId": "lia_key" }, "trueText": "Lia fitted the lock herself. The fresh scratches around the keyhole come from somebody opening it with a screwdriver." },
+  { "id": "lia_window", "type": "shutters", "room": "lia_room", "state": "closed", "short": "window" },
+
+  { "id": "jasmin_bed", "type": "bed", "room": "jasmin_room", "state": "made", "owner": "jasmin", "short": "white bed", "surfaceText": "a white bed with too many cushions" },
+  { "id": "jasmin_vanity", "type": "table", "room": "jasmin_room", "state": "standing", "owner": "jasmin", "short": "vanity table", "surfaceText": "a vanity table with a ring light and a wedding-planner folder" },
+  { "id": "jasmin_rail", "type": "rack", "room": "jasmin_room", "state": "empty", "owner": "jasmin", "short": "clothes rail", "surfaceText": "a rail of dresses in plastic covers" },
+  { "id": "jasmin_door", "type": "door", "room": "jasmin_room", "state": "closed", "owner": "jasmin", "short": "Jasmin's door" },
+  { "id": "jasmin_window", "type": "shutters", "room": "jasmin_room", "state": "open", "short": "window" },
+
+  { "id": "rossli_bar", "type": "counter", "room": "rossli", "state": "clean", "short": "bar", "surfaceText": "a polished bar with the kitchen hatch and the till" },
+  { "id": "rossli_stammtisch", "type": "table", "room": "rossli", "state": "standing", "short": "Stammtisch", "surfaceText": "the regulars' round table under the antlers, with its brass sign" },
+  { "id": "rossli_table", "type": "table", "room": "rossli", "state": "standing", "short": "table", "surfaceText": "a table by the window with a checked cloth" },
+  { "id": "rossli_ofen", "type": "hearth", "room": "rossli", "state": "lit", "short": "tiled stove", "surfaceText": "a green tiled stove, warm" },
+  { "id": "rossli_door", "type": "door", "room": "rossli", "state": "open", "short": "inn door" },
+
+  { "id": "hut_stove", "type": "hearth", "room": "waldhuette", "state": "cold", "short": "wood stove", "surfaceText": "a cast-iron wood stove, cold" },
+  { "id": "hut_table", "type": "table", "room": "waldhuette", "state": "standing", "short": "plank table", "surfaceText": "a plank table with a schnapps bottle and a newspaper" },
+  { "id": "hut_cot", "type": "bed", "room": "waldhuette", "state": "made", "short": "cot", "surfaceText": "a cot with a folded army blanket" },
+  { "id": "hut_door", "type": "door", "room": "waldhuette", "state": "locked", "owner": "werner", "short": "hut door", "data": { "keyId": "werner_keys" } },
+  { "id": "hut_schnapps", "type": "spirits_bottle", "room": "waldhuette", "state": "half", "owner": "werner", "placement": { "relation": "on", "of": "hut_table" }, "short": "bottle of Kirsch", "surfaceText": "a half-empty bottle of Kirsch" },
+
+  { "id": "garden_firebowl", "type": "hearth", "room": "garden", "state": "cold", "owner": "werner", "short": "fire bowl", "surfaceText": "a rusty iron fire bowl full of old ash, old fence posts stacked beside it" },
+  { "id": "chopping_block", "type": "stool", "room": "garden", "state": "standing", "owner": "werner", "short": "chopping block", "surfaceText": "a scarred chopping block by the wood pile" },
+  { "id": "garden_bench", "type": "bench", "room": "garden", "state": "standing", "short": "garden bench", "surfaceText": "a weathered garden bench" },
+  { "id": "bus_bench", "type": "bench", "room": "dorfstrasse", "state": "standing", "short": "bus stop bench", "surfaceText": "the bench at the bus stop, under a timetable" },
+  { "id": "friedhof_bench", "type": "bench", "room": "friedhof", "state": "standing", "short": "bench", "surfaceText": "a bench under the old yew" },
+
+  { "id": "werner_keys", "type": "key", "holder": "werner", "owner": "werner", "name": "Werner's key ring", "short": "key ring", "surfaceText": "a heavy key ring", "trueText": "Werner's key ring: the house, the car, the gun cabinet in the garage, the new padlock on the army crate in the shelter, and the hunting hut." },
+  { "id": "werner_rifle", "type": "rifle", "room": "garage", "state": "unloaded", "owner": "werner", "placement": { "relation": "in", "of": "gun_cabinet" }, "short": "hunting rifle", "trueText": "Werner's bolt-action hunting rifle with a telescopic sight. A box of cartridges lies right next to it in the cabinet, though the law says they must be kept apart." },
+  { "id": "werner_axe", "type": "axe", "room": "garden", "state": "sound", "owner": "werner", "placement": { "relation": "on", "of": "chopping_block" }, "short": "axe", "surfaceText": "a splitting axe stuck in the chopping block" },
+  { "id": "werner_jerrycan", "type": "jerry_can", "room": "garage", "state": "full", "owner": "werner", "placement": { "relation": "beside", "of": "garage_bench" }, "short": "jerry can", "trueText": "Twenty litres of petrol for the mower and the chainsaw." },
+  { "id": "garage_box_cutter", "type": "box_cutter", "room": "garage", "state": "closed", "owner": "werner", "placement": { "relation": "on", "of": "garage_bench" }, "short": "box cutter" },
+  { "id": "werner_letter", "type": "letter", "room": "garage", "state": "opened", "owner": "werner", "placement": { "relation": "under", "of": "garage_bench" }, "visibility": "hidden", "difficulty": 3, "short": "envelope from the quarry", "surfaceText": "a crumpled envelope with the Bünztal quarry's letterhead", "trueText": "Bünztal Kalk AG, 6 November, to Werner Stutz, blasting foreman: dismissal without notice. The October inventory found blasting cartridges missing from the explosives store he was responsible for. The company reserves the right to inform the police." },
+  { "id": "werner_explosives", "type": "explosives", "room": "cellar", "state": "packed", "owner": "werner", "placement": { "relation": "in", "of": "werner_crate" }, "short": "blasting cartridges", "trueText": "Six cartridges of gelatine blasting explosive and a coil of safety fuse, wrapped in a quarry rag and stamped with the lot number of the Bünztal quarry store. Enough to bring down a wall." },
+  { "id": "werner_will", "type": "letter", "room": "parents_room", "state": "sealed", "owner": "werner", "placement": { "relation": "in", "of": "parents_wardrobe" }, "visibility": "hidden", "difficulty": 4, "short": "envelope from the notary", "surfaceText": "a sealed envelope from a notary in Wohlen", "trueText": "Werner's will, made this summer: the house on the Lindenweg goes to Jasmin alone. Marco and Lia get the legal minimum and not a franc more." },
+  { "id": "cellar_screwdriver", "type": "screwdriver", "room": "cellar", "state": "sound", "owner": "werner", "placement": { "relation": "beside", "of": "marco_cot" }, "short": "screwdriver", "trueText": "Werner's long screwdriver from the garage pegboard, its tip scratched with fresh paint flakes from a door lock." },
+
+  { "id": "kitchen_scissors", "type": "scissors", "room": "kitchen", "state": "sharp", "owner": "ruth", "placement": { "relation": "on", "of": "kitchen_counter" }, "short": "kitchen scissors" },
+  { "id": "kitchen_knife", "type": "knife", "room": "kitchen", "state": "sharp", "owner": "ruth", "placement": { "relation": "on", "of": "kitchen_counter" }, "short": "carving knife", "surfaceText": "a long carving knife for the roast" },
+
+  { "id": "ruth_purse", "type": "purse", "holder": "ruth", "state": "light", "owner": "ruth", "short": "household purse", "trueText": "Ruth's household purse: 140 francs. For weeks somebody has been taking twenty-franc notes out of it." },
+  { "id": "ruth_savings_book", "type": "ledger", "room": "stube", "state": "intact", "owner": "ruth", "placement": { "relation": "in", "of": "stube_basket" }, "visibility": "hidden", "difficulty": 3, "name": "a savings book", "short": "savings book", "surfaceText": "a small blue bank book under the knitting", "trueText": "A savings book of the Bünztal Savings Bank in Ruth's name alone: 41,300 francs, paid in a few hundred at a time over twenty years. Werner's name appears nowhere in it." },
+
+  { "id": "marco_purse", "type": "purse", "holder": "marco", "state": "empty", "owner": "marco", "short": "wallet", "trueText": "Marco's wallet: a betting slip, a lottery ticket and no money." },
+  { "id": "marco_debt_note", "type": "letter", "room": "cellar", "state": "opened", "owner": "marco", "placement": { "relation": "under", "of": "marco_cot" }, "visibility": "hidden", "difficulty": 2, "short": "folded note", "surfaceText": "a folded note", "trueText": "In a stranger's handwriting: '9,000 by Monday night, or we come to the house and talk to your father. You know who.'" },
+
+  { "id": "jasmin_purse", "type": "purse", "holder": "jasmin", "state": "heavy", "owner": "jasmin", "short": "white wallet", "surfaceText": "a white designer wallet" },
+
+  { "id": "lia_key", "type": "key", "holder": "lia", "owner": "lia", "short": "room key", "surfaceText": "a small brass key on a fox keychain", "trueText": "The key to Lia's room." },
+  { "id": "lia_smg", "type": "smg", "room": "lia_room", "state": "loaded", "owner": "lia", "placement": { "relation": "in", "of": "lia_wardrobe" }, "visibility": "hidden", "difficulty": 6, "name": "Pfötli", "short": "purple submachine gun", "surfaceText": "a compact submachine gun painted purple with teal paw prints", "trueText": "Lia's home-built submachine gun, 'Pfötli': parts milled after hours at her workshop, painted purple with teal paw prints, a full magazine in it. Owning it is a serious crime in Switzerland; if anyone finds it, she goes to prison." },
+  { "id": "lia_fursuit_vexa", "type": "fursuit", "room": "lia_room", "state": "intact", "owner": "lia", "placement": { "relation": "on", "of": "lia_stand" }, "name": "Vexa", "short": "purple fox fursuit", "surfaceText": "a full fursuit of a purple fox with teal markings", "trueText": "Vexa, Lia's first and favourite fursuit: a purple fox with teal markings, made by a maker in Leipzig. 3,800 francs.", "data": { "color": "purple", "accent": "teal", "species": "fox" } },
+  { "id": "lia_fursuit_ember", "type": "fursuit", "room": "lia_room", "state": "intact", "owner": "lia", "placement": { "relation": "in", "of": "lia_wardrobe" }, "name": "Ember", "short": "red dragon fursuit", "surfaceText": "a full fursuit of a red dragon with golden horns", "trueText": "Ember, Lia's red dragon fursuit with golden horns and belly scales. 4,500 francs.", "data": { "color": "red", "accent": "ochre", "species": "dragon" } },
+  { "id": "lia_fursuit_nova", "type": "fursuit", "room": "cellar", "state": "intact", "owner": "lia", "placement": { "relation": "behind", "of": "cellar_racks" }, "visibility": "hidden", "difficulty": 4, "name": "Nova", "short": "white wolf fursuit", "surfaceText": "a full fursuit of a white snow wolf with ice-blue markings, stuffed into a black bag", "trueText": "Nova, Lia's newest fursuit, delivered nine days ago: a white snow wolf with ice-blue markings. 5,200 francs, 2,000 of it still owed to the maker.", "data": { "color": "linen", "accent": "blue", "species": "wolf" } },
+
+  { "id": "werner_trousers", "type": "trousers", "holder": "werner", "owner": "werner", "state": "worn", "placement": { "relation": "worn" }, "name": "grey work trousers", "short": "work trousers", "data": { "color": "grey" } },
+  { "id": "werner_boots", "type": "boots", "holder": "werner", "owner": "werner", "state": "worn", "placement": { "relation": "worn" }, "name": "heavy boots", "short": "boots", "data": { "color": "leather" } },
+  { "id": "werner_tunic", "type": "tunic", "holder": "werner", "owner": "werner", "state": "worn", "placement": { "relation": "worn" }, "name": "red-checked flannel shirt", "short": "flannel shirt", "data": { "color": "red", "pattern": "checked" } },
+  { "id": "werner_vest", "type": "vest", "holder": "werner", "owner": "werner", "state": "worn", "placement": { "relation": "worn" }, "name": "green loden hunting vest", "short": "hunting vest", "data": { "color": "loden" } },
+
+  { "id": "ruth_skirt", "type": "skirt", "holder": "ruth", "owner": "ruth", "state": "intact", "placement": { "relation": "worn" }, "name": "brown pleated skirt", "short": "pleated skirt", "data": { "color": "brown" } },
+  { "id": "ruth_boots", "type": "boots", "holder": "ruth", "owner": "ruth", "state": "worn", "placement": { "relation": "worn" }, "name": "grey felt slippers", "short": "slippers", "data": { "color": "grey" } },
+  { "id": "ruth_tunic", "type": "tunic", "holder": "ruth", "owner": "ruth", "state": "intact", "placement": { "relation": "worn" }, "name": "white Sunday blouse", "short": "blouse", "data": { "color": "linen" } },
+  { "id": "ruth_apron", "type": "apron", "holder": "ruth", "owner": "ruth", "state": "worn", "placement": { "relation": "worn" }, "name": "blue polka-dot apron", "short": "apron", "data": { "color": "blue", "pattern": "dotted" } },
+
+  { "id": "marco_trousers", "type": "trousers", "holder": "marco", "owner": "marco", "state": "worn", "placement": { "relation": "worn" }, "name": "blue jeans", "short": "jeans", "data": { "color": "denim" } },
+  { "id": "marco_boots", "type": "boots", "holder": "marco", "owner": "marco", "state": "worn", "placement": { "relation": "worn" }, "name": "white sneakers", "short": "sneakers", "data": { "color": "linen" } },
+  { "id": "marco_tunic", "type": "tunic", "holder": "marco", "owner": "marco", "state": "worn", "placement": { "relation": "worn" }, "name": "white T-shirt", "short": "T-shirt", "data": { "color": "linen" } },
+  { "id": "marco_jacket", "type": "jacket", "holder": "marco", "owner": "marco", "state": "worn", "placement": { "relation": "worn" }, "name": "black leather jacket", "short": "leather jacket", "data": { "color": "black" } },
+
+  { "id": "jasmin_dress", "type": "dress", "holder": "jasmin", "owner": "jasmin", "state": "intact", "placement": { "relation": "worn" }, "name": "blush-pink dress with a gold trim", "short": "pink dress", "data": { "color": "rose", "pattern": "trimmed" } },
+  { "id": "jasmin_boots", "type": "boots", "holder": "jasmin", "owner": "jasmin", "state": "intact", "placement": { "relation": "worn" }, "name": "black ankle boots", "short": "ankle boots", "data": { "color": "black" } },
+
+  { "id": "lia_trousers", "type": "trousers", "holder": "lia", "owner": "lia", "state": "worn", "placement": { "relation": "worn" }, "name": "black leggings", "short": "leggings", "data": { "color": "black" } },
+  { "id": "lia_boots", "type": "boots", "holder": "lia", "owner": "lia", "state": "worn", "placement": { "relation": "worn" }, "name": "purple platform boots", "short": "platform boots", "data": { "color": "purple" } },
+  { "id": "lia_hoodie", "type": "hoodie", "holder": "lia", "owner": "lia", "state": "worn", "placement": { "relation": "worn" }, "name": "oversized teal hoodie with a paw print", "short": "teal hoodie", "data": { "color": "teal", "accent": "purple" } }
+]

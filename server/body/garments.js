@@ -14,7 +14,7 @@ export function wornGarments(world, citizenId) {
 
 /** Garments covering a part, outermost first (a cloak before a tunic); destroyed ones cover nothing. */
 export function garmentsCovering(world, citizenId, partId) {
-  const order = { cloak: 0, hood: 1, tunic: 2, skirt: 2, trousers: 2, cap: 1, boots: 2, gloves: 2 };
+  const order = { fursuit: 0, cloak: 0, hood: 1, cap: 1, jacket: 1, apron: 1, vest: 1, hoodie: 2, dress: 2, tunic: 2, skirt: 2, trousers: 2, boots: 2, gloves: 2 };
   return wornGarments(world, citizenId)
     .filter((o) => o.state !== 'destroyed' && world.objects.type(o)?.covers?.includes(partId))
     .sort((a, b) => (order[a.typeId] ?? 5) - (order[b.typeId] ?? 5));

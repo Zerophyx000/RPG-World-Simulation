@@ -1,0 +1,2653 @@
+{
+ "id": "buenzach",
+ "name": "Bünzach",
+ "size": [
+  64,
+  48
+ ],
+ "legend": {
+  ".": "grass",
+  ",": "dirt_path",
+  "=": "cobble",
+  "_": "wood_floor",
+  "s": "stone_floor",
+  "~": "water",
+  "d": "dirt",
+  "#": "stone_wall",
+  "w": "timber_wall",
+  "D": "door",
+  "T": "tree",
+  "b": "bush",
+  "f": "fence"
+ },
+ "layers": {
+  "ground": [
+   "................................................................",
+   "................sssssssssssss...................................",
+   "................sssssssssssss.......................________....",
+   "................sssssssssssss.......................________....",
+   "......,,,,,,,,,,sssssssssssss.......................________....",
+   "......,.........sssssssssssss.......................________....",
+   "......,.........sssssssssssss.......................________....",
+   "......,.........sssssssssssss.......................________....",
+   "......,.___________________________....................,,,,,,,..",
+   "......,.___________________________..........................,..",
+   "......,.___________________________..........................,..",
+   "......,.___________________________..........................,..",
+   "......,.___________________________..........................,..",
+   "......,.___________________________........dddddddddddddddd..,..",
+   "......,.___________________________........dddddddddddddddd..,..",
+   "......,.___________________________........dddddddddddddddd..,..",
+   "......,.___________________________........dddddddddddddddd..,..",
+   "......,.ssssssssssss_______________........dddddddddddddddd..,..",
+   "......,.ssssssssssss_______________........dddddddddddddddd..,..",
+   "......,.ssssssssssss_______________........dddddddddddddddd..,..",
+   "......,.ssssssssssss_______________........dddddddddddddddd..,..",
+   "......,.ssssssssssss_______________........dddddddddddddddd..,..",
+   "......,.ssssssssssss_______________........dddddddddddddddd..,..",
+   "......,.ssssssssssss_______________........dddddddddddddddd..,..",
+   "......,.ssssssssssss_______________..........................,..",
+   "......,.ssssssssssss_______________...............,..........,..",
+   "......,.ssssssssssss_______________...............,..........,..",
+   "......,.ssssssssssss_______________...............,,,,,,,,...,..",
+   "......,.ssssssssssss_______________......................,...,..",
+   "......,.ssssssssssss_______________......................,...,..",
+   "......,.ssssssssssss_______________.......______________.,...,..",
+   "......,.ssssssssssss_______________.......______________.,...,..",
+   "......,...............,...................______________.,...,..",
+   "......,...............,...................______________.,...,..",
+   "......................,...................______________.,...,..",
+   "......................,...................______________.,...,..",
+   "......................,...................______________.,...,..",
+   "......................,...................______________.,...,..",
+   "........dddddddd......,.......dddddd......______________.,...,..",
+   "........dddddddd......,.......dddddd......______________.,...,..",
+   "........dddddddd......,.......dddddd......______________.,...,..",
+   "......................,.........................,........,...,..",
+   "......................,.........................,........,...,..",
+   "..============================================================..",
+   "..============================================================..",
+   "..============================================================..",
+   "..============================================================..",
+   "................................................................"
+  ],
+  "structures": [
+   "................................................................",
+   "................#############...........T...T...............T...",
+   "................#...........#....T..............T...wwwwwwww..T.",
+   "................#...........#.............T.........w......w....",
+   "................D...........#.......T.........T.....w......w....",
+   "................#...........#.....................T.w......w....",
+   "................#...........#............T..........w......w...T",
+   "................######D######................T......wwwDwwww....",
+   "........##############D############..............T..............",
+   "........#..........##...##........#....T...T....................",
+   ".T......#..........##...##........#............T...T............",
+   "........#..........##...DD........#...........................T.",
+   "........#..........DD...##........#.......##################....",
+   "........#..........##...##........#.......#................#....",
+   "........#..........##...##........#.......#................#....",
+   "........#..........##...###########.......#..............T.#...T",
+   "........#####D#######...###########.......#................#....",
+   "........#####D#######...##........#.......#................#....",
+   "........#..........##...##........#.......#................#....",
+   "........#..........##...DD........#.......#................#....",
+   ".T......#..........DD...##........#.......#................#..T.",
+   "........#..........##...##........#.......#................#....",
+   "........#..........##...##........#.......#................#....",
+   "........#..........##...###########.......#T...............#....",
+   "........#############...###########.......#................#....",
+   "........#############...##........#.......########..########....",
+   "........#..........##...##........#.............................",
+   "........#..........##...DD........#.............................",
+   "........#..........DD...##........#.....T.......................",
+   "........#..........##...##........#.............................",
+   ".T......#..........##...##........#.......wwwwwwwwwwwwww......T.",
+   "........##############D############.......w............w........",
+   "..........................................w............w........",
+   "...b..................................b...w............w........",
+   "...b..................................b...w............w........",
+   "...b..................................b...w............w........",
+   "...b..................................b...w............w........",
+   "...b..................................b...w............w........",
+   "...b..................................b...w............w........",
+   "...b..................................b...w............w........",
+   "...b..................................b...wwwwwwDwwwwwww........",
+   "...b..................................b.........................",
+   "....fffffffffffffffff..fffffffffffffff..........................",
+   "................................................................",
+   "................................................................",
+   "................................................................",
+   "................................................................",
+   "...T...................................T........................"
+  ]
+ },
+ "rooms": [
+  {
+   "roomId": "garage",
+   "footprint": [
+    16,
+    1,
+    13,
+    7
+   ],
+   "roof": {
+    "style": "slate",
+    "color": "slate"
+   },
+   "doors": [
+    {
+     "tile": [
+      22,
+      7
+     ],
+     "to": [
+      "hallway"
+     ]
+    },
+    {
+     "tile": [
+      16,
+      4
+     ],
+     "to": [
+      "garden"
+     ]
+    }
+   ],
+   "spots": [
+    {
+     "id": "middle",
+     "label": "in the middle of the garage",
+     "tiles": [
+      [
+       20,
+       4
+      ],
+      [
+       21,
+       4
+      ],
+      [
+       22,
+       4
+      ],
+      [
+       20,
+       5
+      ],
+      [
+       21,
+       5
+      ]
+     ],
+     "objects": [],
+     "default": true
+    },
+    {
+     "id": "inner_door",
+     "label": "by the door into the house",
+     "tiles": [
+      [
+       22,
+       6
+      ],
+      [
+       23,
+       6
+      ]
+     ],
+     "objects": [
+      "garage_inner_door"
+     ]
+    },
+    {
+     "id": "side_door",
+     "label": "by the side door to the garden",
+     "tiles": [
+      [
+       17,
+       4
+      ],
+      [
+       17,
+       5
+      ]
+     ],
+     "objects": [
+      "garage_side_door"
+     ]
+    },
+    {
+     "id": "bench",
+     "label": "at the workbench",
+     "tiles": [
+      [
+       24,
+       3
+      ],
+      [
+       25,
+       3
+      ]
+     ],
+     "objects": [
+      "garage_bench"
+     ]
+    },
+    {
+     "id": "cabinet",
+     "label": "by the steel gun cabinet",
+     "tiles": [
+      [
+       26,
+       4
+      ],
+      [
+       26,
+       5
+      ]
+     ],
+     "objects": [
+      "gun_cabinet"
+     ]
+    },
+    {
+     "id": "pegboard",
+     "label": "by the pegboard and shelves",
+     "tiles": [
+      [
+       18,
+       3
+      ],
+      [
+       19,
+       3
+      ]
+     ],
+     "objects": [
+      "garage_rack"
+     ]
+    }
+   ],
+   "adjacency": [
+    [
+     "middle",
+     "inner_door"
+    ],
+    [
+     "middle",
+     "side_door"
+    ],
+    [
+     "middle",
+     "bench"
+    ],
+    [
+     "bench",
+     "cabinet"
+    ],
+    [
+     "middle",
+     "pegboard"
+    ],
+    [
+     "side_door",
+     "pegboard"
+    ]
+   ],
+   "entries": {
+    "hallway": "inner_door",
+    "garden": "side_door"
+   },
+   "furniture": [
+    {
+     "object": "garage_bench",
+     "at": [
+      24,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "object": "gun_cabinet",
+     "at": [
+      27,
+      4,
+      1,
+      1
+     ]
+    },
+    {
+     "object": "garage_rack",
+     "at": [
+      18,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "object": "garage_inner_door",
+     "wall": [
+      22,
+      7
+     ]
+    },
+    {
+     "object": "garage_side_door",
+     "wall": [
+      16,
+      4
+     ]
+    },
+    {
+     "object": "garage_window",
+     "wall": [
+      20,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "hallway",
+   "footprint": [
+    20,
+    8,
+    5,
+    24
+   ],
+   "roof": {
+    "style": "tile",
+    "color": "red"
+   },
+   "doors": [
+    {
+     "tile": [
+      22,
+      8
+     ],
+     "to": [
+      "garage"
+     ]
+    },
+    {
+     "tile": [
+      20,
+      12
+     ],
+     "to": [
+      "stube"
+     ]
+    },
+    {
+     "tile": [
+      20,
+      20
+     ],
+     "to": [
+      "kitchen"
+     ]
+    },
+    {
+     "tile": [
+      20,
+      28
+     ],
+     "to": [
+      "cellar"
+     ]
+    },
+    {
+     "tile": [
+      24,
+      11
+     ],
+     "to": [
+      "parents_room"
+     ]
+    },
+    {
+     "tile": [
+      24,
+      19
+     ],
+     "to": [
+      "lia_room"
+     ]
+    },
+    {
+     "tile": [
+      24,
+      27
+     ],
+     "to": [
+      "jasmin_room"
+     ]
+    },
+    {
+     "tile": [
+      22,
+      31
+     ],
+     "to": [
+      "garden"
+     ]
+    }
+   ],
+   "spots": [
+    {
+     "id": "stairs",
+     "label": "at the foot of the stairs",
+     "tiles": [
+      [
+       22,
+       19
+      ],
+      [
+       23,
+       19
+      ],
+      [
+       21,
+       20
+      ],
+      [
+       22,
+       20
+      ],
+      [
+       22,
+       21
+      ]
+     ],
+     "objects": [],
+     "default": true
+    },
+    {
+     "id": "back",
+     "label": "at the back of the hallway, by the garage door",
+     "tiles": [
+      [
+       22,
+       9
+      ],
+      [
+       22,
+       10
+      ],
+      [
+       23,
+       10
+      ],
+      [
+       23,
+       11
+      ],
+      [
+       21,
+       11
+      ],
+      [
+       21,
+       12
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "photo",
+     "label": "under the old family photo",
+     "tiles": [
+      [
+       22,
+       15
+      ],
+      [
+       22,
+       16
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "cellar_stairs",
+     "label": "by the cellar stairs",
+     "tiles": [
+      [
+       22,
+       27
+      ],
+      [
+       23,
+       27
+      ],
+      [
+       21,
+       28
+      ],
+      [
+       22,
+       28
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "front",
+     "label": "by the front door",
+     "tiles": [
+      [
+       22,
+       30
+      ],
+      [
+       21,
+       30
+      ]
+     ],
+     "objects": [
+      "front_door",
+      "hall_shoe_bench"
+     ]
+    }
+   ],
+   "adjacency": [
+    [
+     "back",
+     "photo"
+    ],
+    [
+     "photo",
+     "stairs"
+    ],
+    [
+     "stairs",
+     "cellar_stairs"
+    ],
+    [
+     "cellar_stairs",
+     "front"
+    ]
+   ],
+   "entries": {
+    "garage": "back",
+    "stube": "back",
+    "parents_room": "back",
+    "kitchen": "stairs",
+    "lia_room": "stairs",
+    "cellar": "cellar_stairs",
+    "jasmin_room": "cellar_stairs",
+    "garden": "front"
+   },
+   "furniture": [
+    {
+     "object": "hall_shoe_bench",
+     "at": [
+      23,
+      29,
+      1,
+      1
+     ]
+    },
+    {
+     "object": "front_door",
+     "wall": [
+      22,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "stube",
+   "footprint": [
+    8,
+    8,
+    12,
+    9
+   ],
+   "roof": {
+    "style": "tile",
+    "color": "red"
+   },
+   "doors": [
+    {
+     "tile": [
+      19,
+      12
+     ],
+     "to": [
+      "hallway"
+     ]
+    },
+    {
+     "tile": [
+      13,
+      16
+     ],
+     "to": [
+      "kitchen"
+     ]
+    }
+   ],
+   "spots": [
+    {
+     "id": "middle",
+     "label": "in the middle of the Stube",
+     "tiles": [
+      [
+       13,
+       12
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       13
+      ]
+     ],
+     "objects": [],
+     "default": true
+    },
+    {
+     "id": "door",
+     "label": "by the door to the hallway",
+     "tiles": [
+      [
+       18,
+       12
+      ],
+      [
+       17,
+       12
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "ofen",
+     "label": "on the warm bench of the tiled stove",
+     "tiles": [
+      [
+       11,
+       9
+      ],
+      [
+       12,
+       9
+      ],
+      [
+       11,
+       10
+      ]
+     ],
+     "objects": [
+      "stube_ofen"
+     ]
+    },
+    {
+     "id": "sofa",
+     "label": "on the corner sofa",
+     "tiles": [
+      [
+       10,
+       13
+      ],
+      [
+       10,
+       14
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "objects": [
+      "stube_sofa",
+      "stube_table"
+     ]
+    },
+    {
+     "id": "armchair",
+     "label": "in Werner's armchair",
+     "tiles": [
+      [
+       16,
+       10
+      ],
+      [
+       16,
+       11
+      ]
+     ],
+     "objects": [
+      "stube_armchair"
+     ]
+    },
+    {
+     "id": "window",
+     "label": "by the window onto the garden",
+     "tiles": [
+      [
+       14,
+       9
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "objects": [
+      "stube_window"
+     ]
+    },
+    {
+     "id": "kitchen_door",
+     "label": "by the door to the kitchen",
+     "tiles": [
+      [
+       13,
+       15
+      ],
+      [
+       14,
+       15
+      ]
+     ],
+     "objects": []
+    }
+   ],
+   "adjacency": [
+    [
+     "door",
+     "middle"
+    ],
+    [
+     "middle",
+     "ofen"
+    ],
+    [
+     "middle",
+     "sofa"
+    ],
+    [
+     "middle",
+     "armchair"
+    ],
+    [
+     "middle",
+     "window"
+    ],
+    [
+     "middle",
+     "kitchen_door"
+    ],
+    [
+     "armchair",
+     "window"
+    ]
+   ],
+   "entries": {
+    "hallway": "door",
+    "kitchen": "kitchen_door"
+   },
+   "furniture": [
+    {
+     "object": "stube_ofen",
+     "at": [
+      9,
+      9,
+      2,
+      2
+     ]
+    },
+    {
+     "object": "stube_sofa",
+     "at": [
+      9,
+      13,
+      1,
+      3
+     ]
+    },
+    {
+     "object": "stube_table",
+     "at": [
+      11,
+      13,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "stube_armchair",
+     "at": [
+      15,
+      10,
+      1,
+      1
+     ]
+    },
+    {
+     "object": "stube_window",
+     "wall": [
+      14,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "kitchen",
+   "footprint": [
+    8,
+    17,
+    12,
+    8
+   ],
+   "roof": {
+    "style": "tile",
+    "color": "red"
+   },
+   "doors": [
+    {
+     "tile": [
+      19,
+      20
+     ],
+     "to": [
+      "hallway"
+     ]
+    },
+    {
+     "tile": [
+      13,
+      17
+     ],
+     "to": [
+      "stube"
+     ]
+    }
+   ],
+   "spots": [
+    {
+     "id": "door",
+     "label": "by the door to the hallway",
+     "tiles": [
+      [
+       18,
+       20
+      ],
+      [
+       18,
+       21
+      ]
+     ],
+     "objects": [],
+     "default": true
+    },
+    {
+     "id": "stove",
+     "label": "at the stove",
+     "tiles": [
+      [
+       9,
+       19
+      ],
+      [
+       10,
+       19
+      ]
+     ],
+     "objects": [
+      "kitchen_stove"
+     ],
+     "service": "food"
+    },
+    {
+     "id": "counter",
+     "label": "at the counter",
+     "tiles": [
+      [
+       15,
+       19
+      ],
+      [
+       16,
+       19
+      ],
+      [
+       17,
+       19
+      ]
+     ],
+     "objects": [
+      "kitchen_counter"
+     ]
+    },
+    {
+     "id": "table",
+     "label": "at the dining table",
+     "tiles": [
+      [
+       10,
+       21
+      ],
+      [
+       10,
+       22
+      ],
+      [
+       14,
+       21
+      ],
+      [
+       14,
+       22
+      ],
+      [
+       12,
+       23
+      ],
+      [
+       11,
+       23
+      ]
+     ],
+     "objects": [
+      "kitchen_table",
+      "kitchen_bench"
+     ]
+    },
+    {
+     "id": "stube_door",
+     "label": "by the door to the Stube",
+     "tiles": [
+      [
+       13,
+       18
+      ],
+      [
+       13,
+       19
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "window",
+     "label": "by the kitchen window",
+     "tiles": [
+      [
+       9,
+       20
+      ]
+     ],
+     "objects": [
+      "kitchen_window"
+     ]
+    }
+   ],
+   "adjacency": [
+    [
+     "door",
+     "counter"
+    ],
+    [
+     "door",
+     "table"
+    ],
+    [
+     "counter",
+     "stove"
+    ],
+    [
+     "stove",
+     "window"
+    ],
+    [
+     "window",
+     "table"
+    ],
+    [
+     "stube_door",
+     "stove"
+    ],
+    [
+     "stube_door",
+     "counter"
+    ],
+    [
+     "door",
+     "stube_door"
+    ]
+   ],
+   "entries": {
+    "hallway": "door",
+    "stube": "stube_door"
+   },
+   "furniture": [
+    {
+     "object": "kitchen_stove",
+     "at": [
+      9,
+      18,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "kitchen_counter",
+     "at": [
+      15,
+      18,
+      3,
+      1
+     ]
+    },
+    {
+     "object": "kitchen_table",
+     "at": [
+      11,
+      21,
+      3,
+      2
+     ]
+    },
+    {
+     "object": "kitchen_bench",
+     "at": [
+      9,
+      21,
+      1,
+      3
+     ]
+    },
+    {
+     "object": "kitchen_window",
+     "wall": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "cellar",
+   "footprint": [
+    8,
+    25,
+    12,
+    7
+   ],
+   "roof": {
+    "style": "tile",
+    "color": "red"
+   },
+   "doors": [
+    {
+     "tile": [
+      19,
+      28
+     ],
+     "to": [
+      "hallway"
+     ]
+    }
+   ],
+   "spots": [
+    {
+     "id": "stairs",
+     "label": "at the bottom of the cellar stairs",
+     "tiles": [
+      [
+       18,
+       28
+      ],
+      [
+       17,
+       28
+      ]
+     ],
+     "objects": [
+      "cellar_door"
+     ],
+     "default": true
+    },
+    {
+     "id": "shelves",
+     "label": "by the apple and preserve shelves",
+     "tiles": [
+      [
+       9,
+       27
+      ],
+      [
+       10,
+       27
+      ],
+      [
+       11,
+       27
+      ]
+     ],
+     "objects": [
+      "cellar_racks"
+     ]
+    },
+    {
+     "id": "freezer",
+     "label": "by the chest freezer",
+     "tiles": [
+      [
+       14,
+       27
+      ],
+      [
+       15,
+       27
+      ]
+     ],
+     "objects": [
+      "cellar_freezer"
+     ]
+    },
+    {
+     "id": "cot",
+     "label": "in the shelter, by Marco's camp bed",
+     "tiles": [
+      [
+       16,
+       30
+      ],
+      [
+       15,
+       30
+      ],
+      [
+       16,
+       29
+      ]
+     ],
+     "objects": [
+      "marco_cot"
+     ]
+    },
+    {
+     "id": "crates",
+     "label": "in the back of the shelter, by the supply crates",
+     "tiles": [
+      [
+       11,
+       30
+      ],
+      [
+       11,
+       29
+      ],
+      [
+       10,
+       29
+      ]
+     ],
+     "objects": [
+      "werner_crate"
+     ]
+    }
+   ],
+   "adjacency": [
+    [
+     "stairs",
+     "freezer"
+    ],
+    [
+     "stairs",
+     "cot"
+    ],
+    [
+     "freezer",
+     "shelves"
+    ],
+    [
+     "cot",
+     "crates"
+    ],
+    [
+     "shelves",
+     "crates"
+    ]
+   ],
+   "entries": {
+    "hallway": "stairs"
+   },
+   "furniture": [
+    {
+     "object": "cellar_racks",
+     "at": [
+      9,
+      26,
+      3,
+      1
+     ]
+    },
+    {
+     "object": "cellar_freezer",
+     "at": [
+      14,
+      26,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "marco_cot",
+     "at": [
+      17,
+      29,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "werner_crate",
+     "at": [
+      9,
+      30,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "cellar_door",
+     "wall": [
+      19,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "parents_room",
+   "footprint": [
+    25,
+    8,
+    10,
+    8
+   ],
+   "roof": {
+    "style": "tile",
+    "color": "red"
+   },
+   "doors": [
+    {
+     "tile": [
+      25,
+      11
+     ],
+     "to": [
+      "hallway"
+     ]
+    }
+   ],
+   "spots": [
+    {
+     "id": "door",
+     "label": "just inside the bedroom door",
+     "tiles": [
+      [
+       26,
+       11
+      ],
+      [
+       27,
+       11
+      ]
+     ],
+     "objects": [
+      "parents_door"
+     ],
+     "default": true
+    },
+    {
+     "id": "bed",
+     "label": "by the double bed",
+     "tiles": [
+      [
+       29,
+       11
+      ],
+      [
+       29,
+       12
+      ],
+      [
+       32,
+       11
+      ]
+     ],
+     "objects": [
+      "parents_bed"
+     ]
+    },
+    {
+     "id": "wardrobe",
+     "label": "at the big wardrobe",
+     "tiles": [
+      [
+       26,
+       10
+      ],
+      [
+       27,
+       10
+      ]
+     ],
+     "objects": [
+      "parents_wardrobe"
+     ]
+    },
+    {
+     "id": "window",
+     "label": "by the window",
+     "tiles": [
+      [
+       33,
+       11
+      ],
+      [
+       33,
+       12
+      ]
+     ],
+     "objects": [
+      "parents_window"
+     ]
+    }
+   ],
+   "adjacency": [
+    [
+     "door",
+     "bed"
+    ],
+    [
+     "door",
+     "wardrobe"
+    ],
+    [
+     "bed",
+     "window"
+    ]
+   ],
+   "entries": {
+    "hallway": "door"
+   },
+   "furniture": [
+    {
+     "object": "parents_bed",
+     "at": [
+      30,
+      10,
+      2,
+      3
+     ]
+    },
+    {
+     "object": "parents_wardrobe",
+     "at": [
+      26,
+      9,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "parents_door",
+     "wall": [
+      25,
+      11
+     ]
+    },
+    {
+     "object": "parents_window",
+     "wall": [
+      34,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "lia_room",
+   "footprint": [
+    25,
+    16,
+    10,
+    8
+   ],
+   "roof": {
+    "style": "tile",
+    "color": "red"
+   },
+   "doors": [
+    {
+     "tile": [
+      25,
+      19
+     ],
+     "to": [
+      "hallway"
+     ]
+    }
+   ],
+   "spots": [
+    {
+     "id": "door",
+     "label": "just inside the door",
+     "tiles": [
+      [
+       26,
+       19
+      ],
+      [
+       27,
+       19
+      ]
+     ],
+     "objects": [
+      "lia_door"
+     ],
+     "default": true
+    },
+    {
+     "id": "desk",
+     "label": "at the desk with the metal parts",
+     "tiles": [
+      [
+       26,
+       21
+      ],
+      [
+       27,
+       21
+      ]
+     ],
+     "objects": [
+      "lia_desk"
+     ]
+    },
+    {
+     "id": "stand",
+     "label": "by the fursuit stand",
+     "tiles": [
+      [
+       29,
+       18
+      ],
+      [
+       28,
+       17
+      ]
+     ],
+     "objects": [
+      "lia_stand"
+     ]
+    },
+    {
+     "id": "wardrobe",
+     "label": "at the wardrobe",
+     "tiles": [
+      [
+       32,
+       17
+      ],
+      [
+       32,
+       18
+      ]
+     ],
+     "objects": [
+      "lia_wardrobe"
+     ]
+    },
+    {
+     "id": "bed",
+     "label": "on the bed among the plushies",
+     "tiles": [
+      [
+       30,
+       20
+      ],
+      [
+       30,
+       21
+      ]
+     ],
+     "objects": [
+      "lia_bed"
+     ]
+    },
+    {
+     "id": "window",
+     "label": "by the window",
+     "tiles": [
+      [
+       33,
+       20
+      ],
+      [
+       33,
+       21
+      ]
+     ],
+     "objects": [
+      "lia_window"
+     ]
+    }
+   ],
+   "adjacency": [
+    [
+     "door",
+     "desk"
+    ],
+    [
+     "door",
+     "stand"
+    ],
+    [
+     "stand",
+     "wardrobe"
+    ],
+    [
+     "door",
+     "bed"
+    ],
+    [
+     "bed",
+     "window"
+    ],
+    [
+     "wardrobe",
+     "window"
+    ]
+   ],
+   "entries": {
+    "hallway": "door"
+   },
+   "furniture": [
+    {
+     "object": "lia_bed",
+     "at": [
+      31,
+      20,
+      2,
+      2
+     ]
+    },
+    {
+     "object": "lia_wardrobe",
+     "at": [
+      33,
+      17,
+      1,
+      2
+     ]
+    },
+    {
+     "object": "lia_stand",
+     "at": [
+      29,
+      17,
+      1,
+      1
+     ]
+    },
+    {
+     "object": "lia_desk",
+     "at": [
+      26,
+      22,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "lia_door",
+     "wall": [
+      25,
+      19
+     ]
+    },
+    {
+     "object": "lia_window",
+     "wall": [
+      34,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "jasmin_room",
+   "footprint": [
+    25,
+    24,
+    10,
+    8
+   ],
+   "roof": {
+    "style": "tile",
+    "color": "red"
+   },
+   "doors": [
+    {
+     "tile": [
+      25,
+      27
+     ],
+     "to": [
+      "hallway"
+     ]
+    }
+   ],
+   "spots": [
+    {
+     "id": "door",
+     "label": "just inside the door",
+     "tiles": [
+      [
+       26,
+       27
+      ],
+      [
+       27,
+       27
+      ]
+     ],
+     "objects": [
+      "jasmin_door"
+     ],
+     "default": true
+    },
+    {
+     "id": "vanity",
+     "label": "at the vanity mirror",
+     "tiles": [
+      [
+       26,
+       28
+      ],
+      [
+       27,
+       28
+      ]
+     ],
+     "objects": [
+      "jasmin_vanity"
+     ]
+    },
+    {
+     "id": "bed",
+     "label": "by the white bed",
+     "tiles": [
+      [
+       30,
+       25
+      ],
+      [
+       30,
+       26
+      ]
+     ],
+     "objects": [
+      "jasmin_bed"
+     ]
+    },
+    {
+     "id": "rail",
+     "label": "by the clothes rail",
+     "tiles": [
+      [
+       32,
+       28
+      ],
+      [
+       32,
+       29
+      ]
+     ],
+     "objects": [
+      "jasmin_rail"
+     ]
+    },
+    {
+     "id": "window",
+     "label": "by the window",
+     "tiles": [
+      [
+       29,
+       30
+      ],
+      [
+       30,
+       30
+      ]
+     ],
+     "objects": [
+      "jasmin_window"
+     ]
+    }
+   ],
+   "adjacency": [
+    [
+     "door",
+     "vanity"
+    ],
+    [
+     "door",
+     "bed"
+    ],
+    [
+     "door",
+     "rail"
+    ],
+    [
+     "rail",
+     "window"
+    ],
+    [
+     "vanity",
+     "window"
+    ]
+   ],
+   "entries": {
+    "hallway": "door"
+   },
+   "furniture": [
+    {
+     "object": "jasmin_bed",
+     "at": [
+      31,
+      25,
+      2,
+      2
+     ]
+    },
+    {
+     "object": "jasmin_vanity",
+     "at": [
+      26,
+      29,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "jasmin_rail",
+     "at": [
+      33,
+      28,
+      1,
+      2
+     ]
+    },
+    {
+     "object": "jasmin_door",
+     "wall": [
+      25,
+      27
+     ]
+    },
+    {
+     "object": "jasmin_window",
+     "wall": [
+      29,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "rossli",
+   "footprint": [
+    42,
+    30,
+    14,
+    11
+   ],
+   "roof": {
+    "style": "tile",
+    "color": "brown"
+   },
+   "doors": [
+    {
+     "tile": [
+      48,
+      40
+     ],
+     "to": [
+      "dorfstrasse"
+     ]
+    }
+   ],
+   "spots": [
+    {
+     "id": "door",
+     "label": "by the door",
+     "tiles": [
+      [
+       48,
+       39
+      ],
+      [
+       47,
+       39
+      ]
+     ],
+     "objects": [
+      "rossli_door"
+     ],
+     "default": true
+    },
+    {
+     "id": "bar",
+     "label": "at the bar",
+     "tiles": [
+      [
+       44,
+       32
+      ],
+      [
+       45,
+       32
+      ],
+      [
+       46,
+       32
+      ],
+      [
+       47,
+       32
+      ]
+     ],
+     "objects": [
+      "rossli_bar"
+     ],
+     "service": "food"
+    },
+    {
+     "id": "stammtisch",
+     "label": "at the Stammtisch under the antlers",
+     "tiles": [
+      [
+       50,
+       33
+      ],
+      [
+       50,
+       34
+      ],
+      [
+       53,
+       33
+      ]
+     ],
+     "objects": [
+      "rossli_stammtisch"
+     ]
+    },
+    {
+     "id": "table",
+     "label": "at a table by the window",
+     "tiles": [
+      [
+       45,
+       37
+      ],
+      [
+       46,
+       37
+      ],
+      [
+       44,
+       36
+      ]
+     ],
+     "objects": [
+      "rossli_table"
+     ]
+    },
+    {
+     "id": "ofen",
+     "label": "by the tiled stove",
+     "tiles": [
+      [
+       53,
+       32
+      ],
+      [
+       54,
+       32
+      ]
+     ],
+     "objects": [
+      "rossli_ofen"
+     ]
+    }
+   ],
+   "adjacency": [
+    [
+     "door",
+     "bar"
+    ],
+    [
+     "door",
+     "table"
+    ],
+    [
+     "door",
+     "stammtisch"
+    ],
+    [
+     "stammtisch",
+     "ofen"
+    ],
+    [
+     "bar",
+     "table"
+    ]
+   ],
+   "entries": {
+    "dorfstrasse": "door"
+   },
+   "furniture": [
+    {
+     "object": "rossli_bar",
+     "at": [
+      44,
+      31,
+      4,
+      1
+     ]
+    },
+    {
+     "object": "rossli_stammtisch",
+     "at": [
+      51,
+      33,
+      2,
+      2
+     ]
+    },
+    {
+     "object": "rossli_table",
+     "at": [
+      45,
+      36,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "rossli_ofen",
+     "at": [
+      53,
+      31,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "rossli_door",
+     "wall": [
+      48,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "waldhuette",
+   "footprint": [
+    52,
+    2,
+    8,
+    6
+   ],
+   "roof": {
+    "style": "tile",
+    "color": "wood"
+   },
+   "doors": [
+    {
+     "tile": [
+      55,
+      7
+     ],
+     "to": [
+      "dorfstrasse"
+     ]
+    }
+   ],
+   "spots": [
+    {
+     "id": "door",
+     "label": "just inside the hut door",
+     "tiles": [
+      [
+       55,
+       6
+      ],
+      [
+       54,
+       6
+      ]
+     ],
+     "objects": [
+      "hut_door"
+     ],
+     "default": true
+    },
+    {
+     "id": "stove",
+     "label": "by the wood stove",
+     "tiles": [
+      [
+       54,
+       3
+      ],
+      [
+       54,
+       4
+      ]
+     ],
+     "objects": [
+      "hut_stove"
+     ]
+    },
+    {
+     "id": "table",
+     "label": "at the plank table",
+     "tiles": [
+      [
+       56,
+       3
+      ],
+      [
+       57,
+       3
+      ],
+      [
+       56,
+       5
+      ]
+     ],
+     "objects": [
+      "hut_table"
+     ]
+    },
+    {
+     "id": "cot",
+     "label": "on the cot",
+     "tiles": [
+      [
+       57,
+       6
+      ],
+      [
+       57,
+       5
+      ]
+     ],
+     "objects": [
+      "hut_cot"
+     ]
+    }
+   ],
+   "adjacency": [
+    [
+     "door",
+     "stove"
+    ],
+    [
+     "door",
+     "table"
+    ],
+    [
+     "door",
+     "cot"
+    ],
+    [
+     "table",
+     "cot"
+    ]
+   ],
+   "entries": {
+    "dorfstrasse": "door"
+   },
+   "furniture": [
+    {
+     "object": "hut_stove",
+     "at": [
+      53,
+      3,
+      1,
+      1
+     ]
+    },
+    {
+     "object": "hut_table",
+     "at": [
+      56,
+      4,
+      2,
+      1
+     ]
+    },
+    {
+     "object": "hut_cot",
+     "at": [
+      58,
+      5,
+      1,
+      2
+     ]
+    },
+    {
+     "object": "hut_door",
+     "wall": [
+      55,
+      7
+     ]
+    }
+   ]
+  }
+ ],
+ "areas": [
+  {
+   "roomId": "garden",
+   "tiles": "rect:4,33,34,9",
+   "spots": [
+    {
+     "id": "path",
+     "label": "on the path by the front door",
+     "tiles": [
+      [
+       22,
+       33
+      ],
+      [
+       22,
+       34
+      ],
+      [
+       23,
+       34
+      ]
+     ],
+     "objects": [],
+     "default": true
+    },
+    {
+     "id": "gate",
+     "label": "at the garden gate",
+     "tiles": [
+      [
+       21,
+       41
+      ],
+      [
+       22,
+       41
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "firebowl",
+     "label": "by the fire bowl",
+     "tiles": [
+      [
+       13,
+       37
+      ],
+      [
+       13,
+       38
+      ],
+      [
+       12,
+       38
+      ]
+     ],
+     "objects": [
+      "garden_firebowl"
+     ]
+    },
+    {
+     "id": "woodpile",
+     "label": "by the wood pile and the chopping block",
+     "tiles": [
+      [
+       27,
+       36
+      ],
+      [
+       29,
+       36
+      ],
+      [
+       28,
+       37
+      ]
+     ],
+     "objects": [
+      "chopping_block"
+     ]
+    },
+    {
+     "id": "garage_path",
+     "label": "on the path round to the garage",
+     "tiles": [
+      [
+       6,
+       33
+      ],
+      [
+       6,
+       34
+      ],
+      [
+       7,
+       34
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "bench",
+     "label": "on the garden bench",
+     "tiles": [
+      [
+       8,
+       36
+      ],
+      [
+       9,
+       36
+      ]
+     ],
+     "objects": [
+      "garden_bench"
+     ]
+    }
+   ],
+   "adjacency": [
+    [
+     "path",
+     "gate"
+    ],
+    [
+     "path",
+     "firebowl"
+    ],
+    [
+     "path",
+     "woodpile"
+    ],
+    [
+     "path",
+     "garage_path"
+    ],
+    [
+     "garage_path",
+     "bench"
+    ],
+    [
+     "bench",
+     "firebowl"
+    ]
+   ],
+   "entries": {
+    "hallway": "path",
+    "garage": "garage_path",
+    "dorfstrasse": "gate"
+   },
+   "furniture": [
+    {
+     "object": "garden_firebowl",
+     "at": [
+      12,
+      37,
+      1,
+      1
+     ]
+    },
+    {
+     "object": "chopping_block",
+     "at": [
+      28,
+      36,
+      1,
+      1
+     ]
+    },
+    {
+     "object": "garden_bench",
+     "at": [
+      8,
+      35,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "dorfstrasse",
+   "tiles": "rect:2,43,60,4",
+   "spots": [
+    {
+     "id": "gate",
+     "label": "outside the Stutz garden gate",
+     "tiles": [
+      [
+       21,
+       44
+      ],
+      [
+       22,
+       44
+      ]
+     ],
+     "objects": [],
+     "default": true
+    },
+    {
+     "id": "fountain",
+     "label": "at the village fountain",
+     "tiles": [
+      [
+       10,
+       45
+      ],
+      [
+       11,
+       45
+      ],
+      [
+       12,
+       44
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "busstop",
+     "label": "at the bus stop bench",
+     "tiles": [
+      [
+       30,
+       44
+      ],
+      [
+       31,
+       44
+      ]
+     ],
+     "objects": [
+      "bus_bench"
+     ]
+    },
+    {
+     "id": "rossli",
+     "label": "outside the Rössli",
+     "tiles": [
+      [
+       48,
+       44
+      ],
+      [
+       49,
+       44
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "east",
+     "label": "at the end of the street, where the forest path starts",
+     "tiles": [
+      [
+       57,
+       44
+      ],
+      [
+       58,
+       44
+      ],
+      [
+       58,
+       45
+      ]
+     ],
+     "objects": []
+    }
+   ],
+   "adjacency": [
+    [
+     "gate",
+     "fountain"
+    ],
+    [
+     "gate",
+     "busstop"
+    ],
+    [
+     "busstop",
+     "rossli"
+    ],
+    [
+     "rossli",
+     "east"
+    ]
+   ],
+   "entries": {
+    "garden": "gate",
+    "rossli": "rossli",
+    "friedhof": "east",
+    "waldhuette": "east"
+   },
+   "furniture": [
+    {
+     "object": "bus_bench",
+     "at": [
+      30,
+      43,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roomId": "friedhof",
+   "tiles": "rect:42,12,18,14",
+   "spots": [
+    {
+     "id": "gate",
+     "label": "at the churchyard gate",
+     "tiles": [
+      [
+       50,
+       24
+      ],
+      [
+       51,
+       24
+      ]
+     ],
+     "objects": [],
+     "default": true
+    },
+    {
+     "id": "church_door",
+     "label": "by the church door",
+     "tiles": [
+      [
+       46,
+       14
+      ],
+      [
+       47,
+       14
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "stutz_grave",
+     "label": "at the Stutz family grave by the wall",
+     "tiles": [
+      [
+       44,
+       20
+      ],
+      [
+       45,
+       20
+      ]
+     ],
+     "objects": []
+    },
+    {
+     "id": "bench",
+     "label": "on the bench under the yew",
+     "tiles": [
+      [
+       55,
+       17
+      ],
+      [
+       56,
+       17
+      ]
+     ],
+     "objects": [
+      "friedhof_bench"
+     ]
+    },
+    {
+     "id": "empty_plot",
+     "label": "by the empty plot at the far wall",
+     "tiles": [
+      [
+       53,
+       22
+      ],
+      [
+       54,
+       22
+      ]
+     ],
+     "objects": []
+    }
+   ],
+   "adjacency": [
+    [
+     "gate",
+     "church_door"
+    ],
+    [
+     "gate",
+     "stutz_grave"
+    ],
+    [
+     "gate",
+     "bench"
+    ],
+    [
+     "gate",
+     "empty_plot"
+    ],
+    [
+     "bench",
+     "empty_plot"
+    ]
+   ],
+   "entries": {
+    "dorfstrasse": "gate"
+   },
+   "furniture": [
+    {
+     "object": "friedhof_bench",
+     "at": [
+      55,
+      16,
+      2,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "decor": [
+  {
+   "type": "flowers",
+   "tile": [
+    24,
+    34
+   ]
+  },
+  {
+   "type": "rock",
+   "tile": [
+    35,
+    35
+   ]
+  },
+  {
+   "type": "barrel",
+   "tile": [
+    5,
+    2
+   ]
+  },
+  {
+   "type": "crate",
+   "tile": [
+    41,
+    41
+   ]
+  },
+  {
+   "type": "flowers",
+   "tile": [
+    44,
+    21
+   ]
+  },
+  {
+   "type": "flowers",
+   "tile": [
+    45,
+    21
+   ]
+  },
+  {
+   "type": "flowers",
+   "tile": [
+    53,
+    21
+   ]
+  }
+ ]
+}

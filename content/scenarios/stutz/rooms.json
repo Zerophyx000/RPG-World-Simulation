@@ -1,0 +1,141 @@
+[
+  {
+    "id": "dorfstrasse", "name": "the village street", "x": 50, "y": 92, "kind": "street", "detail": "normal", "danger": 0, "construction": "stone",
+    "description": "The main street of Bünzach on a grey Advent Sunday: an old stone fountain with a long trough, a bus stop with a bench, the Volg shop shut for Sunday, the painted sign of the Rössli and, at the end, the tower of St. Martin's church. Advent wreaths hang on the doors and the air smells of wood smoke.",
+    "appearance": "A quiet village street with a stone fountain.",
+    "tags": ["outdoor", "public", "water"],
+    "affordances": ["walk", "draw water at the fountain", "wait at the bus stop", "be seen by the neighbours"],
+    "aliases": ["the street", "dorfstrasse", "the village", "the fountain", "the bus stop", "outside"],
+    "exits": [{ "to": "garden", "travelMinutes": 1 }, { "to": "rossli", "travelMinutes": 1 }, { "to": "friedhof", "travelMinutes": 3 }, { "to": "waldhuette", "travelMinutes": 20 }]
+  },
+  {
+    "id": "rossli", "name": "the Rössli", "x": 75, "y": 72, "kind": "inn", "detail": "normal", "danger": 0, "construction": "timber",
+    "description": "The village inn: a low wood-panelled room with the regulars' table under a pair of antlers, a green tiled stove, a bar and a smell of coffee, fried fish and schnapps. On a Sunday morning it is nearly empty. Plates come out of the kitchen hatch at the bar; you pay at the till and nobody here takes sides in a family's business.",
+    "appearance": "A whitewashed inn with green shutters and a painted horse on its sign.",
+    "tags": ["indoor", "public"],
+    "affordances": ["eat", "drink coffee or beer", "sit at the regulars' table", "get away from the house"],
+    "aliases": ["rössli", "rossli", "the inn", "the pub", "the restaurant", "gasthof"],
+    "services": { "food": { "minutes": 30, "hungerRelief": 55, "description": "Sunday plates from the kitchen hatch: Zürcher Geschnetzeltes, Rösti, coffee", "stock": { "current": 24, "max": 40 } } },
+    "exits": [{ "to": "dorfstrasse", "travelMinutes": 1 }]
+  },
+  {
+    "id": "friedhof", "name": "the churchyard of St. Martin", "x": 80, "y": 35, "kind": "yard", "detail": "normal", "danger": 0,
+    "description": "The small walled churchyard around the Catholic church of St. Martin: neat rows of graves with grave lanterns and fir sprigs for Advent, the Stutz family grave of Werner's parents by the wall, a bench under an old yew, the church door, and an empty plot by the far wall. Mass on Sunday is at ten.",
+    "appearance": "A walled churchyard below a white church tower.",
+    "tags": ["outdoor", "public", "sacred"],
+    "affordances": ["visit the graves", "light a grave lantern", "pray", "sit under the yew", "dig a grave"],
+    "aliases": ["churchyard", "the church", "st. martin", "cemetery", "graveyard", "friedhof"],
+    "services": { "burial": { "description": "consecrated ground where the people of Bünzach are buried" } },
+    "exits": [{ "to": "dorfstrasse", "travelMinutes": 3 }]
+  },
+  {
+    "id": "waldhuette", "name": "the hunting hut", "x": 88, "y": 8, "kind": "hut", "detail": "sparse", "danger": 1, "construction": "timber",
+    "description": "A one-room hut of dark planks at the edge of the beech forest, belonging to the village hunting society: a cast-iron wood stove, a plank table, a cot with an army blanket, antlers nailed to every wall and a window onto a frosted meadow. In November nobody else comes up here.",
+    "appearance": "A dark plank hut at the edge of the forest, smoke rising from its tin chimney.",
+    "tags": ["indoor", "private", "wild"],
+    "affordances": ["light the stove", "sit alone", "drink in peace", "watch the meadow"],
+    "aliases": ["the hut", "hunting hut", "the forest", "jagdhütte", "waldhütte", "the woods"],
+    "owner": "werner",
+    "services": { "bed": { "quality": "rough", "description": "a cot with an army blanket" } },
+    "exits": [{ "to": "dorfstrasse", "travelMinutes": 20 }]
+  },
+  {
+    "id": "garden", "name": "the garden", "x": 30, "y": 80, "kind": "garden", "detail": "normal", "danger": 0,
+    "description": "The fenced garden around the Stutz house on the Lindenweg: a frosted lawn, vegetable beds put to bed for the winter, a stacked wood pile with a chopping block, a rusty iron fire bowl where Werner burns garden waste, a bench and a garden gnome by the gate. From here you see the front door, the garage and the street.",
+    "appearance": "A tidy fenced garden in front of a white house with a red tiled roof.",
+    "tags": ["outdoor", "private"],
+    "affordances": ["split wood", "burn things in the fire bowl", "smoke in peace", "watch the street"],
+    "aliases": ["the garden", "the yard", "outside the house", "the fire bowl", "the wood pile"],
+    "owner": "werner",
+    "exits": [{ "to": "dorfstrasse", "travelMinutes": 1 }, { "to": "hallway", "travelMinutes": 1 }, { "to": "garage", "travelMinutes": 1 }]
+  },
+  {
+    "id": "hallway", "name": "the hallway", "x": 35, "y": 45, "kind": "hall", "detail": "normal", "danger": 0, "construction": "stone",
+    "description": "The narrow hallway of the house: a shoe bench with five pairs of slippers, coats on hooks, the stairs with a worn runner, a crucifix and a framed photo of the whole family from twenty years ago, all smiling. Every door in the house opens onto it, and every word said in it can be heard in every room.",
+    "appearance": "The front door of a white house with a brass name plate: Stutz.",
+    "tags": ["indoor", "private"],
+    "affordances": ["listen at doors", "pass through", "take your coat"],
+    "aliases": ["hallway", "the hall", "the stairs", "the corridor", "the house", "home"],
+    "owner": "werner",
+    "exits": [
+      { "to": "garden", "travelMinutes": 1 }, { "to": "stube", "travelMinutes": 1 }, { "to": "kitchen", "travelMinutes": 1 }, { "to": "parents_room", "travelMinutes": 1 },
+      { "to": "lia_room", "travelMinutes": 1 }, { "to": "jasmin_room", "travelMinutes": 1 }, { "to": "cellar", "travelMinutes": 1 }, { "to": "garage", "travelMinutes": 1 }
+    ]
+  },
+  {
+    "id": "stube", "name": "the Stube", "x": 20, "y": 30, "kind": "living room", "detail": "rich", "danger": 0, "construction": "stone",
+    "description": "The living room: a green tiled stove you can sit against to warm your back, Werner's leather armchair facing the television, a corner sofa, a low table with the Advent wreath (today the first candle is lit), a crucifix in the corner and Ruth's sewing basket by the stove. The window looks onto the garden.",
+    "appearance": "The living-room window of the Stutz house.",
+    "tags": ["indoor", "private", "home"],
+    "affordances": ["warm yourself at the stove", "watch television", "light the Advent candle", "sit and sulk"],
+    "aliases": ["stube", "the living room", "the sitting room", "the tiled stove", "kachelofen"],
+    "owner": "werner",
+    "exits": [{ "to": "hallway", "travelMinutes": 1 }, { "to": "kitchen", "travelMinutes": 1 }]
+  },
+  {
+    "id": "kitchen", "name": "the kitchen", "x": 20, "y": 50, "kind": "kitchen", "detail": "rich", "danger": 0, "construction": "stone",
+    "description": "A spotless family kitchen: an electric stove and oven, a long counter with the knife block and the kitchen scissors, a corner bench around the dining table where the family eats, the butcher's calendar on the wall, and the smell of coffee, fresh Zopf and a Sunday roast. The tap gives cold water.",
+    "appearance": "The kitchen window of the Stutz house, steamed up.",
+    "tags": ["indoor", "private", "home", "water"],
+    "affordances": ["eat", "cook", "drink coffee", "sit at the family table", "wash up"],
+    "aliases": ["kitchen", "the dining table", "the table", "küche"],
+    "owner": "werner",
+    "services": { "food": { "minutes": 25, "hungerRelief": 60, "description": "Ruth's cooking: coffee and Zopf in the morning, the Sunday roast with mashed potatoes at noon", "operator": "ruth",
+      "stock": { "current": 14, "max": 25, "perWorkHour": 5, "work": ["oven", "counter"], "words": "cook|roast|bake|zopf|peel|stir|kitchen|prepar(e|ing)|potato" } } },
+    "exits": [{ "to": "hallway", "travelMinutes": 1 }, { "to": "stube", "travelMinutes": 1 }]
+  },
+  {
+    "id": "parents_room", "name": "Werner and Ruth's bedroom", "x": 50, "y": 30, "kind": "bedroom", "detail": "normal", "danger": 0, "construction": "stone",
+    "description": "A dim bedroom: a heavy oak double bed with a carved headboard, two night tables, a big wardrobe, a picture of the Virgin over the bed and Werner's roe-deer antlers on the wall. It smells of mothballs and Werner's aftershave.",
+    "appearance": "A closed bedroom door.",
+    "tags": ["indoor", "private", "home"],
+    "affordances": ["sleep", "rest", "dress", "search the wardrobe"],
+    "aliases": ["the parents' room", "the bedroom", "werner's room", "ruth's room", "mum and dad's room"],
+    "owner": "werner",
+    "services": { "bed": { "quality": "good", "description": "the oak double bed" } },
+    "exits": [{ "to": "hallway", "travelMinutes": 1 }]
+  },
+  {
+    "id": "lia_room", "name": "Lia's room", "x": 50, "y": 45, "kind": "bedroom", "detail": "rich", "danger": 0, "construction": "stone",
+    "description": "A small room that looks like nothing else in the house: purple fairy lights, fursuit heads on a shelf watching the door, a fursuit stand, a sewing machine, a desk covered in machined metal parts and calipers, a wardrobe, convention posters on every wall and a bed buried in plush animals. The door has a lock Lia fitted herself.",
+    "appearance": "A door covered in stickers, with a hand-lettered sign: KNOCK.",
+    "tags": ["indoor", "private", "home"],
+    "affordances": ["sleep", "sew", "work on metal parts", "put on a fursuit", "lock yourself in"],
+    "aliases": ["lia's room", "lukas's room", "the furry room", "her room"],
+    "owner": "lia",
+    "services": { "bed": { "quality": "good", "description": "Lia's bed under a heap of plush animals" } },
+    "exits": [{ "to": "hallway", "travelMinutes": 1 }]
+  },
+  {
+    "id": "jasmin_room", "name": "Jasmin's room", "x": 50, "y": 60, "kind": "bedroom", "detail": "normal", "danger": 0, "construction": "stone",
+    "description": "A white, spotless room: a ring light, a vanity table covered in make-up, a fat wedding-planner folder, a rail of dresses in plastic covers, a full-length mirror and a framed photo of Jasmin with her fiancé Dario.",
+    "appearance": "A white door with a heart-shaped wreath on it.",
+    "tags": ["indoor", "private", "home"],
+    "affordances": ["sleep", "do your make-up", "plan the wedding", "lock yourself in"],
+    "aliases": ["jasmin's room", "her room", "the white room"],
+    "owner": "jasmin",
+    "services": { "bed": { "quality": "good", "description": "Jasmin's white bed" } },
+    "exits": [{ "to": "hallway", "travelMinutes": 1 }]
+  },
+  {
+    "id": "cellar", "name": "the cellar", "x": 20, "y": 65, "kind": "cellar", "detail": "normal", "danger": 0, "construction": "stone",
+    "description": "Down the cellar stairs: a cold concrete room with shelves of apples and preserved fruit, a chest freezer and the boiler, and behind a heavy steel door the house's civil-defence shelter, with bunk beds, emergency water and Werner's army supply crates. Marco has slept down here on a camp bed since his divorce. No window, one bulb.",
+    "appearance": "Concrete stairs going down to a steel door.",
+    "tags": ["indoor", "private", "home"],
+    "affordances": ["sleep", "fetch apples or preserves", "hide things", "be left alone"],
+    "aliases": ["cellar", "the basement", "the shelter", "schutzraum", "marco's room", "the bunker"],
+    "owner": "werner",
+    "services": { "bed": { "quality": "rough", "description": "a camp bed in the shelter" } },
+    "exits": [{ "to": "hallway", "travelMinutes": 1 }]
+  },
+  {
+    "id": "garage", "name": "the garage", "x": 35, "y": 10, "kind": "workshop", "detail": "rich", "danger": 0, "construction": "stone",
+    "description": "Werner's garage and workshop: the old estate car, a workbench with a vice, tools hanging on a pegboard each inside its painted outline, the lawnmower, a red jerry can of petrol, a steel gun cabinet bolted to the wall and his hunting jacket on a nail. It smells of oil and petrol.",
+    "appearance": "A grey garage door beside the house.",
+    "tags": ["indoor", "private", "workplace"],
+    "affordances": ["work at the bench", "fetch tools", "clean a gun", "be alone"],
+    "aliases": ["garage", "the workshop", "werner's workshop", "the gun cabinet"],
+    "owner": "werner",
+    "exits": [{ "to": "hallway", "travelMinutes": 1 }, { "to": "garden", "travelMinutes": 1 }]
+  }
+]
